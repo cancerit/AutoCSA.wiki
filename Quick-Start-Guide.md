@@ -56,7 +56,7 @@ Click through the installation guide. You must accept our license agreement in o
 
 The initial setup of AutoCSA has been simplified by the use of a setup wizard which will guide you through a series of menus and questions. The wizard system prompts the user for where the trace files are located, where the output should go and the make up of the trace file name.
 
-5a) Defining Input/Ouput Folders and Filename Format
+## **a)** Defining Input/Ouput Folders and Filename Format
 
 The second page of the wizard prompts you for an example of a sample trace file and 2 folder locations (folders for input/output, Figure 3). The following three bullet points should help you to fill in this page of the wizard:-
 
@@ -86,7 +86,7 @@ Figure 4. Completed Page 3 of the Setup Wizard![Installer Page 3](https://github
 
 
 
-5b) DNA Amplimer Sequence and the Amplimer.Properties File
+## **b)** DNA Amplimer Sequence and the Amplimer.Properties File
 
 Once the fields for the trace file have been defined the wizard then goes onto defining the DNA amplimer sequences. In order for AutoCSA to run it must have the actual DNA sequence of the amplimer. A data file containing the amplimer information for the example set has been provided in the zip file called amplimer.properties. This means this stage can be skipped by clicking the finish button (Figure 5). However, in order to run AutoCSA the amplimer.properties file must be copied to the standaloneCSA directory from the example_set directory (Figure 6).
 

@@ -13,7 +13,7 @@ For a quick demo of AutoCSA web-based viewer click here. In order to get AutoCSA
 The following documentation is available:-
 
 * [[Quick Start Guide|Quick-Start-Guide]]
-* Installation and User Guide
+* [[Installation and User Guide|Installation-and-User-Guide]]
 * Detailed Description of the Algorithm
 * Using the AutoCSA API
 * AutoCSA API

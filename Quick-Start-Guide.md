@@ -49,7 +49,7 @@ Figure 2. Example_data Subfolders
 
 AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the zip download. The installer will then guide you through the initial setup stages.
 
-Click through the installation guide. You must accept our license agreement in order to complete the installation. The guide will also prompt you for where you would like the software installed. The default location is **C:\Program Files\AutoCSA** (hint:- it is worth noting where the software is installed as you will need to go to this folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
+Click through the installation guide. You must accept our license agreement in order to complete the installation. The guide will also prompt you for where you would like the software installed. The default location is `C:\Program Files\AutoCSA` (hint:- it is worth noting where the software is installed as you will need to go to this folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
 
 
 # Setting up AutoCSA

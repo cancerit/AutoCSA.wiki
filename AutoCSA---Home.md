@@ -1,5 +1,3 @@
-# AutoCSA
-
 ## Summary
 
 AutoCSA (Automatic Comparative Sequence Analysis) is a mutation detection program designed to detect small mutations (1-50 bases) in sequence traces. The software is capable of detecting both homozygous and heterozygous base substitutions, as well as small insertions and deletions, to a high sensitivity. 

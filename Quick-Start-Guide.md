@@ -2,10 +2,10 @@
 
 * [Introduction](#introduction)
 * [Installing Java](#installing-java)
-* [Download AutoCSA and the Example Set](#Download-AutoCSA-and-the-Example-Set)
-* [Install AutoCSA](#Install-AutoCSA)
-* [Setting Up AutoCSA](#Setting-Up-AutoCSA)
-* [Running AutoCSA](#Running-AutoCSA)
+* [Download AutoCSA and the Example Set](#download-autocsa-and-the-example-Set)
+* [Install AutoCSA](#install-AutoCSA)
+* [Setting Up AutoCSA](#setting-up-AutoCSA)
+* [Running AutoCSA](#running-AutoCSA)
 
 # Introduction
 

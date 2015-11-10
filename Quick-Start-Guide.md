@@ -9,7 +9,7 @@
 
 # Introduction
 
-This document will guide you through setting up AutoCSA to run with the example set provided on the website. The example set contains 4 mutations, a heterozygous substitution, a homozygous substitution, a heterozygous indel and a homozygous indel. This guide's aim is to get AutoCSA running as quickly as possible on your system, if more information is required please consult the Installation and User Guide.
+This document will guide you through setting up AutoCSA to run with the example set provided on the website. The example set contains 4 mutations, a heterozygous substitution, a homozygous substitution, a heterozygous indel and a homozygous indel. This guide's aim is to get AutoCSA running as quickly as possible on your system, if more information is required please consult the [[Installation and User Guide|Installation-and-User-Guide]].
 
 
 

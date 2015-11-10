@@ -2,10 +2,10 @@
 
 * [Introduction](#introduction)
 * [Installing Java](#installing-java)
-* Download AutoCSA and the Example Set
-* Install AutoCSA
-* Setting Up AutoCSA
-* Running AutoCSA
+* [Download AutoCSA and the Example Set](#Download-AutoCSA-and-the-Example-Set)
+* [Install AutoCSA](#Install-AutoCSA)
+* [Setting Up AutoCSA](#Setting-Up-AutoCSA)
+* [Running AutoCSA](#Running-AutoCSA)
 
 # Introduction
 
@@ -24,7 +24,7 @@ Figure 1 java.com website
 
 
 
-3. Download AutoCSA and the Example Set
+# Download AutoCSA and the Example Set
 
 AutoCSA and an example dataset are available from here. You just need to click on the link and save the file to a folder on your computer. Once downloaded the zip file must be uncompressed, for PC users right click on the zip file and select extract all, which will run the Extraction Wizard program. This should result in a directory called AutoCSA being created containing the following:
 AutoCSA
@@ -42,14 +42,14 @@ Figure 2 Example_data Subfolders
 
 
 
-4. Install AutoCSA
+# Install AutoCSA
 
 AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the zip download. The installer will then guide you through the initial setup stages.
 
 Click through the installation guide. You must accept our license agreement in order to complete the installation. The guide will also prompt you for where you would like the software installed. The default location is C:\Program Files\AutoCSA (hint:- it is worth noting where the software is installed as you will need to go to this folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
 
 
-5. Setting up AutoCSA
+# Setting up AutoCSA
 
 The initial setup of AutoCSA has been simplified by the use of a setup wizard which will guide you through a series of menus and questions. The wizard system prompts the user for where the trace files are located, where the output should go and the make up of the trace file name.
 

@@ -1,19 +1,19 @@
 # Quick Start AutoCSA Guide
 
-* [Introduction](###1. introduction)
-* Installing Java
+* [Introduction](###introduction)
+* [Installing Java](###installing Java)
 * Download AutoCSA and the Example Set
 * Install AutoCSA
 * Setting Up AutoCSA
 * Running AutoCSA
 
-### 1. Introduction
+### Introduction
 
 This document will guide you through setting up AutoCSA to run with the example set provided on the website. The example set contains 4 mutations, a heterozygous substitution, a homozygous substitution, a heterozygous indel and a homozygous indel. This guide's aim is to get AutoCSA running as quickly as possible on your system, if more information is required please consult the Installation and User Guide.
 
 
 
-2. Installing Java
+### Installing Java
 
 If you already have a version of java running on your machine this stage can be skipped. Otherwise you will need to install an up to date version of the Java Virtual Machine (JVM). The JVM is available from the Sun Microsystems website (http://www.java.com).
 

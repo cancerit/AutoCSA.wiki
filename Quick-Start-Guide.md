@@ -27,14 +27,16 @@ Figure 1. java.com website![java.com](https://github.com/cancerit/AutoCSA/blob/m
 # Download AutoCSA and the Example Set
 
 AutoCSA and an example dataset are available from here. You just need to click on the link and save the file to a folder on your computer. Once downloaded the zip file must be uncompressed, for PC users right click on the zip file and select extract all, which will run the Extraction Wizard program. This should result in a directory called AutoCSA being created containing the following:
-AutoCSA
-csa-installer.jar
-example_data
-amplimer.properties
-BRAFexon11
-INSRRexon3
-STK11exon1
-TNNI3Kexon23
+
+* AutoCSA
+ * csa-installer.jar
+ * example_data
+   * amplimer.properties
+   * BRAFexon11
+   * INSRRexon3
+   * STK11exon1
+   * TNNI3Kexon23
+
 There will also be a single file in the example_data directory called amplimer.properties which will be needed later.
 
 

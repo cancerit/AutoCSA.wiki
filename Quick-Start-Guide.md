@@ -98,7 +98,7 @@ Figure 6 Copy the Amplimer.properties file to the StandaloneCSA folder
 
 
 
-6. Running AutoCSA
+# Running AutoCSA
 
 Once setup is complete AutoCSA can be run by clicking on the run icon in the folder where AutoCSA was installed (Figure 7). The default location is C:\Program Files\AutoCSA. You must make sure that the new amplimer.properties file has been copied from the example_set directory to this directory or AutoCSA will not run properly.
 

@@ -61,7 +61,7 @@ An example sequencing file. The wizard requires the location of an example trace
 Root of input directories. This is the top folder where the trace files are stored. AutoCSA will look in all subdirectories below this for trace files and if all the other data which is needed is available will analyse the trace. Again, click the browse button and navigate to the directory. Then Click Open.
 An output location. This is the directory where the webpages and excel spreadsheets containing the output will be saved to. You need to create a directory to store the output in a convenient place. Then click the browse button, navigate to the output directory and select it. Then click Open.
 
-Figure 3 Page 2 of the Setup Wizard![Installer page 2](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/installerPage2.png)
+Figure 3. Page 2 of the Setup Wizard![Installer page 2](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/installerPage2.png)
 
 
 
@@ -79,7 +79,7 @@ The questions are:-
 9. Please enter the text that defines the reverse trace, e.g. "r" or "a", (any numeric characters will be removed). r
 10. Please enter the number (shown in the file components table) indicating which traces are paired together in this experiment, e.g. "Run1", (any non-numeric characters will be removed). 5
 
-Figure 4 Completed Page 3 of the Setup Wizard![Installer Page 3](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/installerPage3.png)
+Figure 4. Completed Page 3 of the Setup Wizard![Installer Page 3](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/installerPage3.png)
 
 
 
@@ -87,13 +87,13 @@ Figure 4 Completed Page 3 of the Setup Wizard![Installer Page 3](https://github.
 
 Once the fields for the trace file have been defined the wizard then goes onto defining the DNA amplimer sequences. In order for AutoCSA to run it must have the actual DNA sequence of the amplimer. A data file containing the amplimer information for the example set has been provided in the zip file called amplimer.properties. This means this stage can be skipped by clicking the finish button (Figure 5). However, in order to run AutoCSA the amplimer.properties file must be copied to the standaloneCSA directory from the example_set directory (Figure 6).
 
-Figure 5 Page to add Amplimer Sequence can be skipped![Amplimer addition](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/installerPage4unChanged.png)
+Figure 5. Page to add Amplimer Sequence can be skipped![Amplimer addition](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/installerPage4unChanged.png)
 
 
 
 Before going onto the next section you must copy the amplimer.properties file from the example_set folder to the standaloneCSA directory or AutoCSA will not run properly (Figure 6).
 
-Figure 6 Copy the Amplimer.properties file to the StandaloneCSA folder![Copy amplimer.properties](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/relocatingAmplimerProperties.png)
+Figure 6. Copy the Amplimer.properties file to the StandaloneCSA folder![Copy amplimer.properties](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/relocatingAmplimerProperties.png)
 
 
 
@@ -101,10 +101,10 @@ Figure 6 Copy the Amplimer.properties file to the StandaloneCSA folder![Copy amp
 
 Once setup is complete AutoCSA can be run by clicking on the run icon in the folder where AutoCSA was installed (Figure 7). The default location is C:\Program Files\AutoCSA. You must make sure that the new amplimer.properties file has been copied from the example_set directory to this directory or AutoCSA will not run properly.
 
-Figure 7 StandaloneCSA folder, to run AutoCSA double click the run icon![Run CSA](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/runCsa.png)
+Figure 7. StandaloneCSA folder, to run AutoCSA double click the run icon![Run CSA](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/runCsa.png)
 
 
 
 A terminal will appear which will display the progress of the software and also any errors (Figure 8). Once AutoCSA has finished running it will automatically open a web browser with a summary of the results. For further information please consult the Installation and User Guide.
 
-Figure 8 Terminal Displaying Progress of AutoCSA![CSA Terminal](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/csaTermProgress.png)
+Figure 8. Terminal Displaying Progress of AutoCSA![CSA Terminal](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/csaTermProgress.png)

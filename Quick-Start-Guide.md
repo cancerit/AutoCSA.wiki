@@ -29,18 +29,19 @@ Figure 1. java.com website![java.com](https://github.com/cancerit/AutoCSA/blob/m
 AutoCSA and an example dataset are available from here. You just need to click on the link and save the file to a folder on your computer. Once downloaded the zip file must be uncompressed, for PC users right click on the zip file and select extract all, which will run the Extraction Wizard program. This should result in a directory called AutoCSA being created containing the following:
 
 * AutoCSA
- * csa-installer.jar
- * example_data
-   * amplimer.properties
-   * BRAFexon11
-   * INSRRexon3
-   * STK11exon1
-   * TNNI3Kexon23
+  * csa-installer.jar
+  * example_data
+    * amplimer.properties
+    * BRAFexon11
+    * INSRRexon3
+    * STK11exon1
+    * TNNI3Kexon23
 
 There will also be a single file in the example_data directory called amplimer.properties which will be needed later.
 
 
-Figure 2. Example_data Subfolders![Example_data Subfolders](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/zipFile.png)
+Figure 2. Example_data Subfolders
+![Example_data Subfolders](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/zipFile.png)
 
 
 
@@ -48,7 +49,7 @@ Figure 2. Example_data Subfolders![Example_data Subfolders](https://github.com/c
 
 AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the zip download. The installer will then guide you through the initial setup stages.
 
-Click through the installation guide. You must accept our license agreement in order to complete the installation. The guide will also prompt you for where you would like the software installed. The default location is C:\Program Files\AutoCSA (hint:- it is worth noting where the software is installed as you will need to go to this folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
+Click through the installation guide. You must accept our license agreement in order to complete the installation. The guide will also prompt you for where you would like the software installed. The default location is **C:\Program Files\AutoCSA** (hint:- it is worth noting where the software is installed as you will need to go to this folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
 
 
 # Setting up AutoCSA

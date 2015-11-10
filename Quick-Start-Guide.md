@@ -1,7 +1,7 @@
 # Quick Start AutoCSA Guide
 
 * [Introduction](#introduction)
-* [Installing Java](#installing)
+* [Installing Java](#installing-java)
 * Download AutoCSA and the Example Set
 * Install AutoCSA
 * Setting Up AutoCSA

@@ -30,7 +30,7 @@ In order to run AutoCSA successfully it is important to understand the main conc
 AutoCSA uses the known DNA amplimer sequence to match the peaks in the trace with bases in the amplimer (Figure 1). This stage is also used to provide information for identification of homozygous mutations.
 
 Figure 1. Example of Peak Matching
-![Peak matching](https://github.com/cancerit/AutoCSA/tree/master/wiki/images/install_guideguide-fig1.PNG)
+![Peak matching](https://github.com/cancerit/AutoCSA/tree/master/wiki/images/install_guide/guide-fig1.png)
 
 
 ## 3.b) Heterozygote Mutation Signature

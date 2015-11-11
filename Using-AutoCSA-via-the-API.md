@@ -3,4 +3,4 @@ All of the files required to incorporate AutoCSA into your own pipeline are gene
  - resources (dir)
 The resources directory and contents must be in the directory that the subsequent application is executed from.
 
-Details regarding the major methods are given in the [API](api)
+Details regarding the major methods are given in the [API](api/failes)

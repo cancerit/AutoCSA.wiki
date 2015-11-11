@@ -14,7 +14,9 @@ AutoCSA uses the known amplimer DNA sequence to match nucleotides with peaks in 
 The sequence trace that is being screened for mutations (test trace) is compared to a reference sequence trace to detect heterozygous variants. The goal here is to detect any decrease in peak intensity of test trace nucleotides compared to the reference trace, i.e. calculate peak height drops. The best quality reference sequence trace is selected automatically from a panel of sequences, by scoring each trace based on quality and coverage.
 Since peak intensities vary on a trace by trace basis the intensities of the peaks must be normalised before trace comparison. In fact it is the intensity ratios of test to reference trace that are normalised. Peak intensity ratios at each nucleotide of the compared traces are normalised over the region of coverage common to both traces. Normalisation is performed trace wise rather than channel wise and yields an intensity ratio free of any trace and channel scaling effects. In order to perform the trace-wise normalisation it is necessary to account for the different scaling of each channel. For this purpose channel correction factors are calculated, firstly by assigning one channel as a reference, then finding the average intensity ratio (test to reference over all peaks) of each channel and dividing these by the same quantity for the reference channel.
 The steps in the normalisation procedure can be summarised as follows;
+
 ![formula](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/formula.png)
+
 This ratio (Dropj) quantifies the test trace nucleotide peak height drop which is the main signature used to identify heterozygous bases.
 
 # Variant Detection

@@ -100,8 +100,7 @@ AutoCSA comes with an installer so you just need to double click on csa-installe
 Click through the installation guide (Figure 4). You must accept our license agreement in order to complete the installation. The guide will also prompt you to where you would like the software to be installed. The default location is C:\Program Files\AutoCSA (hint:- it is worth noting where the software is installed as you will need to go to the folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
 
 Figure 4. Installation Wizard
-
-
+![Install Wizard](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/AutoCSA_guide_v1_fig4.png)
 
 
 # 5. Setting up AutoCSA
@@ -134,8 +133,8 @@ An example sequencing file. The wizard requires the location of an example trace
 Root of input directories. This is the top folder where the trace files are stored. AutoCSA will look in all subdirectories below this for trace files and if all the other data which is needed is available will analyse the trace. Again, click the browse button and navigate to the directory. Then Click Open.
 An output location. This is the directory where the webpages and excel spreadsheets containing the output will be saved to. You need to create a directory to store the output in a convenient place. Then click the browse button, navigate to the output directory and select it. Then click Open.
 
-Figure 5 Page 2 of the Setup Wizard, (define sample trace file and input and output folders)
-
+Figure 5. Page 2 of the Setup Wizard, (define sample trace file and input and output folders)
+![Setup Page 2](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/installerPage2.png)
 
 
 The wizard then takes the sample file that you provided on the last page and using the file as an example asks a series of questions so the fields in the filename can be defined (Figure 6).
@@ -158,7 +157,8 @@ The wizard then splits the filename up and lists the fields in the filename comp
 9. Please enter the text that defines the reverse trace, e.g. "r" or "a", (any numeric characters will be removed). r
 10. Please enter the number (shown in the file components table) indicating which traces are paired together in this experiment, e.g. "Run1", (any non-numeric characters will be removed). 5
 
-Figure 6 Setup Wizard Completed File Format Form
+Figure 6. Setup Wizard Completed File Format Form
+![Setup complete](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/installerPage3.png)
 
 
 

@@ -30,14 +30,14 @@ In order to run AutoCSA successfully it is important to understand the main conc
 AutoCSA uses the known DNA amplimer sequence to match the peaks in the trace with bases in the amplimer (Figure 1). This stage is also used to provide information for identification of homozygous mutations.
 
 Figure 1. Example of Peak Matching
-![Peak matching](https://github.com/cancerit/AutoCSA/tree/master/wiki/images/install_guide/guide-fig1.png)
+![Peak matching](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/guide-fig1.png)
 
 
 ## 3.b) Heterozygote Mutation Signature
 The main concept of AutoCSA is that it compares the trace of interest against a reference trace in order to detect heterozygous mutations. AutoCSA scans both traces looking for drops in height of corresponding peaks between the reference and trace of interest which are then marked as a potential mutations (Figure 2). The peak height drop needs to be 20% or greater to be flagged as a potential mutation. Any drop that is less than 20% is ignored and any equal or above is run through a further set of tests to see if it is a valid mutation.
 
 Figure 2.
-![Peak height drop](https://github.com/cancerit/AutoCSA/tree/master/wiki/images/install_guide/AutoCSA_guide_v1_fig2.png)
+![Peak height drop](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/AutoCSA_guide_v1_fig2.png)
 
 
 ## 3.c) Reference Trace Selection
@@ -88,7 +88,8 @@ If you already have a version of java running on your machine this stage can be 
 
 Download java software from (http://www.java.com). Just click the download button on the java.com website and the webpages will guide you through the installation process and will also test if the install has been successful (Figure 3).
 
-Figure 3 java.com website
+Figure 3. java.com website
+![Java site](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/javaCom.png)
 
 
 
@@ -98,7 +99,7 @@ AutoCSA comes with an installer so you just need to double click on csa-installe
 
 Click through the installation guide (Figure 4). You must accept our license agreement in order to complete the installation. The guide will also prompt you to where you would like the software to be installed. The default location is C:\Program Files\AutoCSA (hint:- it is worth noting where the software is installed as you will need to go to the folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
 
-Figure 4 Installation Wizard
+Figure 4. Installation Wizard
 
 
 

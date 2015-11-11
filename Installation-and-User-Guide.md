@@ -162,13 +162,12 @@ Figure 6. Setup Wizard Completed File Format Form
 
 
 
-
 ## 5.b) DNA Amplimer Sequence
 
 Once the fields for the trace file have been defined the wizard then goes onto define the DNA amplimer sequences (Figure 7). In order for AutoCSA to run it must have the actual DNA sequence for each DNA amplimer defined. The wizard will prompt you for the name of the amplimer sequence, the actual DNA sequence and the coordinates of the region of interest (ROI, AutoCSA will ignore any mutations outside this region). By filling in the New Amplimer Section and clicking the add button the wizard will load this information into AutoCSA (use ctrl-v to paste in the sequence). Multiple entries can be added and once all the amplimers have been added just click the finish button to complete setup. To add further amplimers the wizard can be run again or the information can be manually added to the amplimer properties file (see manually configuring AutoCSA section). AutoCSA is now ready to run.
 
-Figure 7 Setup Wizard Amplimer Form
-
+Figure 7. Setup Wizard Amplimer Form
+![Setup Amplimer](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/installerPage4.png)
 
 
 ## 5.c) Manually configuring AutoCSA
@@ -177,14 +176,14 @@ There are two main configuration files for AutoCSA, the standaloneCsa.properties
 
 The standaloneCsa properties file contains information on the makeup of the file name, where input/output directories are and several other parameters (See Parameters Section, Figure 8).
 
-Figure 8 Example of a StandaloneCSA Property File
-
+Figure 8. Example of a StandaloneCSA Property File
+![Property File](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/AutoCSA_guide_v1_fig18.png)
 
 
 The amplimer file contains the DNA sequence for each amplimer sequence and the Region of Interest coordinates on the amplimer (Figure 9). Rather than going through the wizard it is easier for users to directly edit and add amplimers manually to the file.
 
-Figure 9 Example of a Amplimer File
-
+Figure 9. Example of a Amplimer File
+![Amplimer File](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/AutoCSA_guide_v1_fig19.png)
 
 
 
@@ -192,7 +191,8 @@ Figure 9 Example of a Amplimer File
 
 Once setup is complete AutoCSA can be run by clicking on the run icon in the folder where AutoCSA was installed (Figure 10). The default location is C:\Program Files\AutoCSA. A terminal will appear which will display the progress of the software and also any errors. Once AutoCSA has finished running it will automatically open a web browser with a summary of the results. Details of the web interfaces is detailed in the next section.
 
-Figure 10 Running AutoCSA
+Figure 10. Running AutoCSA
+![Running AutoCSA](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/AutoCSA_guide_v1_fig17.png)
 
 
 
@@ -211,37 +211,42 @@ For a demo click here
 
 The index.html page lists the amplimer sequences that have been screened and links to the comparisons that were performed (Comparison data), information about the reference traces used (Wildtypes) and number of mutations identified (Figure 11).
 
-Figure 11 AutoCSA Summary Page
+Figure 11. AutoCSA Summary Page
+![Summary Page](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/viewIndex.png)
 
 
 
 Clicking on an amplimer name gives information on the length of the DNA amplimer, the region of interest (roi), the CDS mapping and translation (if provided) the actual DNA sequence (Figure 12). The region of interest (roi) defines the area of the trace that AutoCSA will mark up mutations. Mutations outside this area will be ignored.
 
-Figure 12 Amplimer Information
+Figure 12. Amplimer Information
+![Amplimer Information](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/viewAmplimer.png)
 
 
 
 The results link gives a list of comparisons carried out and what mutations were called (Figure 13). The DNA name, direction of sequencing (forward or reverse), run id that pairs the forward and reverse trace, status of trace (pass/fail), coverage, quality score, number of substitutions and other mutation types are recorded for each comparison. The mutations can be viewed by clicking on substitution or other mutation column. Clicking on the run id for a trace brings up a full trace view of the trace (if option to generate full traces has been switched on, default is off).
 
-Figure 13 Comparison Summary Page
+Figure 13. Comparison Summary Page
+![Amplimer Information](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/compSummary.png)
 
 
 
 The detailed view of a substitution, displays four traces with 20 bases either side of the potential mutation (Figure 14). The top two traces are the traces that AutoCSA used to call the mutation. The very top trace being the reference trace and the second trace being the trace being screened for mutations. The mutation position is marked with a shaded region with the colour coding for the actual base in the amplimer sequence (Guanine=grey, Cytosine=blue, Thymine=red, Adenine=green). The third and fourth traces are the reverse sequenced traces with the third trace being the reverse trace under-investigation and the bottom the reverse reference trace. Information on the position, zygosity, type and base change of the mutation is recorded in a text box to the right of the traces.
 
-Figure 14 Detailed Substitution View
-
+Figure 14. Detailed Substitution View
+![Detailed Substitution View](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/hetSubView.png)
 
 
 Insertions and Deletions are displayed using a slightly different format (Figure 15). In this case the complete trace and the reference trace are displayed in a scrollable window. For homozygous mutations the mutation is shaded and the wild type bases put above the position.
 
-Figure 15 Detailed Homozygous Insertion and Deletion Page
+Figure 15. Detailed Homozygous Insertion and Deletion Page
+![Detailed Homozygous Insertion and Deletion Page](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/homDelView.png)
 
 
 
 For heterozygous insertions and deletions a scrollable window with the trace and reference trace is provided (Figure 16). The start of the mutation is marked on the trace.
 
-Figure 16 Detailed Heterozygous Insertion and Deletion Page
+Figure 16. Detailed Heterozygous Insertion and Deletion Page
+![Detailed Heterozygous Insertion and Deletion Page](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/hetDelView.png)
 
 
 
@@ -254,25 +259,26 @@ As outlined in the "Main Concepts of AutoCSA" section above, the main signature 
 The drop value can be altered in AutoCSA by editing the critMutRatio parameter in the csa_analysis.properties file. This file is located in the resource subfolder where StandaloneCSA has been installed. The change can be made by using a simple text editor like notepad.
 
 
-standaloneCsa.properties
-Property	Default	Usage
-amplimer_name	initialsed in setup	position in filename that is the amplimer name
-antisense_identifier	initialsed in setup	character indicating antisense/reverse sequencing direction
-delimiter	initialsed in setup	character between filename components
-direction	initialsed in setup	position in filename that indicates sequencing direction
-dna_name	initialsed in setup	position in filename that indicates sample name
-flagging	1	flagging will run when '1'
-generate_all_full_traces	0	all full trace views generated when '1'
+### standaloneCsa.properties
+| Property | Default | Usage |
+| --- | --- | --- |
+amplimer_name | initialsed in setup | position in filename that is the amplimer name
+antisense_identifier | initialsed in setup | character indicating antisense/reverse sequencing direction
+delimiter | initialsed in setup | character between filename components
+direction | initialsed in setup | position in filename that indicates sequencing direction
+dna_name | initialsed in setup | position in filename that indicates sample name
+flagging | 1 | flagging will run when '1'
+generate_all_full_traces | 0 | all full trace views generated when '1'
 (normally only generated when a variant is found or best normal trace)
-mobility_correct	0	applies to 'scf' files, currently not used
-remove_not_in_roi	1	removes variants outside of ROI from view when '1'
-run_num	initialsed in setup	position in filename that indicates run number
-sample_type	initialsed in setup	position in filename that indicates wildtype or variant sample
-sense_identifier	initialsed in setup	character indicating sense/forward sequencing direction
-seq_file_extension	initialsed in setup	extension on sequencing files
-seq_files_path	initialsed in setup	path to root directory containing sequencing files
-view_output	initialsed in setup	path where output files will be written
-wildtype_identifier	initialsed in setup	text indicating sample as reference/wildtype
+mobility_correct | 0 | applies to 'scf' files, currently not used
+remove_not_in_roi | 1 | removes variants outside of ROI from view when '1'
+run_num	initialsed in setup | position in filename that indicates run number
+sample_type | initialsed in setup | position in filename that indicates wildtype or variant sample
+sense_identifier | initialsed in setup | character indicating sense/forward sequencing direction
+seq_file_extension | initialsed in setup | extension on sequencing files
+seq_files_path | initialsed in setup | path to root directory containing sequencing files
+view_output | initialsed in setup | path where output files will be written
+wildtype_identifier | initialsed in setup | text indicating sample as reference/wildtype
 
 Flagging switch (flagging)
 Flagging uses a series of rules to filter out false calls. If the sequence traces are of very good quality or sensitivity needs to be kept very high then flagging can be switched off. This is achieved by setting the "flagging" parameter to 0 in the standaloneCSA properties file.
@@ -294,7 +300,8 @@ cds-STK11=atggaggtggtgga.............
 
 Once the relevant information has been added to the amplimer.properties file AutoCSA will then attempt to automatically annotate called mutations.
 
-Figure 17 Fields required in the amplimer.properties file for protein annotation
+Figure 17. Fields required in the amplimer.properties file for protein annotation
+![amplimer.properties file](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/ampProperties.png)
 
 
 

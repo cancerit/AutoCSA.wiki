@@ -9,7 +9,7 @@
 9. [Protein Annotation](#protein-annotation)
 10. [Requirements](#requirements)
 11. [Detailed Algorithm](#detailed-algorithm)
-12. [Region of Interest (ROI)](#region-of-interest-(roi))
+12. [Region of Interest (ROI)](#region-of-interest-roi)
 13. [Licence](#licence)
 
 # Introduction

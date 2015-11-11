@@ -6,7 +6,7 @@ It has specifically been written with high throughput environments in mind, so i
 
 ## Documentation
 
-For a quick demo of AutoCSA web-based viewer click here. In order to get AutoCSA working we recommend that you run through the Quick Start Guide using the sample data set provided. 
+For a quick demo of AutoCSA web-based viewer click here. In order to get AutoCSA working we recommend that you run through the [[Quick Start Guide|Quick-Start-Guide]] using the sample data set provided. 
 
 The following documentation is available:-
 

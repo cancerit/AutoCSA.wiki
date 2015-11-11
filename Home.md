@@ -35,7 +35,7 @@ The software has been tested successfully under Linux, MS windows XP, and Mac OS
 
 ## Download Files
 
-Please read the licensing agreement before downloading and using the software. 
+Please read the [[licensing agreement|AutoCSA-License]] before downloading and using the software. 
 
 File	Version	Description	Released
 AutoCSA	1.0	Includes example data files	6/06/07

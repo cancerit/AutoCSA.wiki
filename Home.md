@@ -38,7 +38,7 @@ The software has been tested successfully under Linux, MS windows XP, and Mac OS
 Please read the [[licensing agreement|AutoCSA-License]] before downloading and using the software. 
 
 File | Version | Description | Released
---- | --- | ---
+---- | ------- | ---------- | --------
 AutoCSA | 1.0 | Includes example data files | 6/06/07
 AutoCSA API | 1.0 | Javadocs | 22/02/07
 		

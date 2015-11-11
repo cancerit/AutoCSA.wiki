@@ -280,13 +280,13 @@ seq_files_path | initialsed in setup | path to root directory containing sequenc
 view_output | initialsed in setup | path where output files will be written
 wildtype_identifier | initialsed in setup | text indicating sample as reference/wildtype
 
-Flagging switch (flagging)
+**Flagging switch** (flagging)
 Flagging uses a series of rules to filter out false calls. If the sequence traces are of very good quality or sensitivity needs to be kept very high then flagging can be switched off. This is achieved by setting the "flagging" parameter to 0 in the standaloneCSA properties file.
 
-Full trace file generation (generate_all_full_traces)
+**Full trace file generation** (generate_all_full_traces)
 AutoCSA generates an image of the mutation and surrounding bases to allow manual review by the user. There is also the option to switch on full trace generation which generates a full trace. By default this is switched to off as it slows the speed of analysis.
 
-Removal of variants not in ROI (remove_not_in_roi)
+**Removal of variants not in ROI** (remove_not_in_roi)
 Variants found outside of the region of interest are normally removed as these are expected to be in areas of poor quality (the beginning and end of the amplimer).
 
 # 9. Protein Annotation

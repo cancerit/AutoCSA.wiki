@@ -84,7 +84,7 @@ Listed below are a description of all possible sequence variant types called by 
 AutoCSA should run on most computer systems as long as it supports a recent version of the java programming language (or java runtime environment). However, we have only tested the code on Linux, MS Windows XP and Mac OS X 10 and cannot guarantee that it will work or run as designed on other systems.
 
 ## 4.a) Installing Java
-If you already have a version of java running on your machine this stage can be skipped. Otherwise you will need to install an up to date version of the Java Virtual Machine (JVM). The JVM is available from the Sun Microsystems website (http://www.java.com).
+If you already have a version of java running on your machine this stage can be skipped. Otherwise you will need to install an up to date version of the Java Virtual Machine (JVM). The JVM is available from the Oracle Java website (http://www.java.com).
 
 Download java software from (http://www.java.com). Just click the download button on the java.com website and the webpages will guide you through the installation process and will also test if the install has been successful (Figure 3).
 
@@ -95,7 +95,7 @@ Figure 3. java.com website
 
 
 ## 4.b) Installing AutoCSA
-AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the zip download. The installer will then guide you through the initial setup stages.
+AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the [zip download](http://web.archive.org/web/20130202003352/http://www.sanger.ac.uk/genetics/CGP/Software/AutoCSA/downloads/AutoCSA.zip). The installer will then guide you through the initial setup stages.
 
 Click through the installation guide (Figure 4). You must accept our license agreement in order to complete the installation. The guide will also prompt you to where you would like the software to be installed. The default location is C:\Program Files\AutoCSA (hint:- it is worth noting where the software is installed as you will need to go to the folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
 
@@ -111,27 +111,27 @@ The initial setup of AutoCSA has been simplified by the use of a setup wizard wh
 
 The second page of the wizard prompts you for an example of a sample trace file and 2 folder locations, input/output (Figure 5). AutoCSA requires that certain information about a file is recorded in its actual name. An identifier is used to split these fields within the file name which can be defined by the user. Below is an example format for the reference and sample trace names with underscore (_) being used to split the different components of the file name.
 
-Example of reference trace filenames:
+**Example of reference trace filenames:**
 
 BRCA1exon2_Normal1_reference_f_Run1.ab1
 BRCA1exon2_Normal1_reference_r_Run1.ab1
 
-Example of sample trace filenames:
+**Example of sample trace filenames:**
 
 BRCA1exon2_Patient1_sample_f_Run1.ab1
 BRCA1exon2_Patient1_sample_r_Run1.ab1
 
 All filenames should contain the five fields below:-
-Amplimer name (e.g. BRCA1exon2)
-Sample name (e.g. Normal1, Patient1)
-Indication if the file is a reference or a sample trace (e.g. reference or sample)
-Direction sequencing was carried out, forward (f) or reverse (r) strand (e.g. f or r)
-Indication which forward and reverse traces are paired together (Must contain one or more numerical digits)(e.g. Run1, Run2)
+- Amplimer name (e.g. BRCA1exon2)
+- Sample name (e.g. Normal1, Patient1)
+- Indication if the file is a reference or a sample trace (e.g. reference or sample)
+- Direction sequencing was carried out, forward (f) or reverse (r) strand (e.g. f or r)
+- Indication which forward and reverse traces are paired together (Must contain one or more numerical digits)(e.g. Run1, Run2)
 
 The following three bullet points should help you to fill in page 2 of the wizard (Figure 5):-
-An example sequencing file. The wizard requires the location of an example trace file, which it then uses to help define the fields in the file name on the next page. Click the browse button and navigate to a folder with a trace file and select the file. Then click Open, the wizard should automically add the path of this file to the text box.
-Root of input directories. This is the top folder where the trace files are stored. AutoCSA will look in all subdirectories below this for trace files and if all the other data which is needed is available will analyse the trace. Again, click the browse button and navigate to the directory. Then Click Open.
-An output location. This is the directory where the webpages and excel spreadsheets containing the output will be saved to. You need to create a directory to store the output in a convenient place. Then click the browse button, navigate to the output directory and select it. Then click Open.
+- **An example sequencing file.** The wizard requires the location of an example trace file, which it then uses to help define the fields in the file name on the next page. Click the browse button and navigate to a folder with a trace file and select the file. Then click Open, the wizard should automically add the path of this file to the text box.
+- **Root of input directories.** This is the top folder where the trace files are stored. AutoCSA will look in all subdirectories below this for trace files and if all the other data which is needed is available will analyse the trace. Again, click the browse button and navigate to the directory. Then Click Open.
+- **An output location.** This is the directory where the webpages and excel spreadsheets containing the output will be saved to. You need to create a directory to store the output in a convenient place. Then click the browse button, navigate to the output directory and select it. Then click Open.
 
 Figure 5. Page 2 of the Setup Wizard, (define sample trace file and input and output folders)
 ![Setup Page 2](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/installerPage2.png)

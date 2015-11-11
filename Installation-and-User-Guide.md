@@ -198,7 +198,7 @@ Figure 9. Example of a Amplimer File
 
 # 6. Running AutoCSA
 
-Once setup is complete AutoCSA can be run by clicking on the run icon in the folder where AutoCSA was installed (Figure 10). The default location is C:\Program Files\AutoCSA. A terminal will appear which will display the progress of the software and also any errors. Once AutoCSA has finished running it will automatically open a web browser with a summary of the results. Details of the web interfaces is detailed in the next section.
+Once setup is complete AutoCSA can be run by clicking on the run icon in the folder where AutoCSA was installed (Figure 10). The default location is `C:\Program Files\AutoCSA`. A terminal will appear which will display the progress of the software and also any errors. Once AutoCSA has finished running it will automatically open a web browser with a summary of the results. Details of the web interfaces is detailed in the next section.
 
 Figure 10. Running AutoCSA
 ![Running AutoCSA](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/AutoCSA_guide_v1_fig17.png)
@@ -206,10 +206,11 @@ Figure 10. Running AutoCSA
 
 
 Running AutoCSA's example set
-An example set of trace files are available from our website so you can test AutoCSA and get used to configuring the system. The example set has examples of the 4 main mutations that AutoCSA can detect, a heterozygous substitution, a homozygous substitution, a heterozygous indel and a homozygous indel. The zipped file is available from here. You just need to click on the link and save to a folder on your computer. Once downloaded the zip file must be decompressed by double clicking on the icon. Once downloading and uncompressing has been completed you then need to follow these instructions to configure AutoCSA (further help on running the example data set is available from the quick start document ):-
-Rerun the setup program and follow the instructions as in the setup AutoCSA section above. The files are named as set out in the above section. The amplimer section can be ignored as a completed amplimer.properties file comes in the top directory of the zip file.
-Copy the amplimer.properties file from the downloaded directory to the directory where AutoCSA is installed.
-Run AutoCSA by clicking on the run icon in the AutoCSA directory (see start of this section).
+An example set of trace files are available from our website so you can test AutoCSA and get used to configuring the system. The example set has examples of the 4 main mutations that AutoCSA can detect, a heterozygous substitution, a homozygous substitution, a heterozygous indel and a homozygous indel. The zipped file is available from [here](insert link). You just need to click on the link and save to a folder on your computer. Once downloaded the zip file must be decompressed by double clicking on the icon. Once downloading and uncompressing has been completed you then need to follow these instructions to configure AutoCSA (further help on running the example data set is available from the [quick start document](#Quick-Start-Guide) ):-
+
+1. Rerun the setup program and follow the instructions as in the setup AutoCSA section above. The files are named as set out in the above section. The amplimer section can be ignored as a completed amplimer.properties file comes in the top directory of the zip file.
+2. Copy the amplimer.properties file from the downloaded directory to the directory where AutoCSA is installed.
+3. Run AutoCSA by clicking on the run icon in the AutoCSA directory (see start of this section).
 
 
 # 7. Web interface

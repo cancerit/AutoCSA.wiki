@@ -1,7 +1,7 @@
 1. [Introduction](#introduction)
 2. [Release](#release)
 3. [The Main Concepts of AutoCSA](#the-main-concepts-of-autocsa)
-4. [Installing AutoCSA](#installing-autocsa)
+4. [Installing AutoCSA](#installing-java-and-autocsa)
 5. [Setting Up AutoCSA](#setting-up-autocsa)
 6. [Running AutoCSA](#running-autocsa)
 7. [Web Interface](#web-interface)

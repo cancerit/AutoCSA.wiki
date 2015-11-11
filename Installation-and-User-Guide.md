@@ -29,14 +29,15 @@ In order to run AutoCSA successfully it is important to understand the main conc
 ## 3.a) Peak Matching
 AutoCSA uses the known DNA amplimer sequence to match the peaks in the trace with bases in the amplimer (Figure 1). This stage is also used to provide information for identification of homozygous mutations.
 
-Figure 1 Example of Peak Matching
-
+Figure 1. Example of Peak Matching
+![Peak matching](https://github.com/cancerit/AutoCSA/tree/master/wiki/images/install_guideguide-fig1.PNG)
 
 
 ## 3.b) Heterozygote Mutation Signature
 The main concept of AutoCSA is that it compares the trace of interest against a reference trace in order to detect heterozygous mutations. AutoCSA scans both traces looking for drops in height of corresponding peaks between the reference and trace of interest which are then marked as a potential mutations (Figure 2). The peak height drop needs to be 20% or greater to be flagged as a potential mutation. Any drop that is less than 20% is ignored and any equal or above is run through a further set of tests to see if it is a valid mutation.
 
-Figure 2
+Figure 2.
+![Peak height drop](https://github.com/cancerit/AutoCSA/tree/master/wiki/images/install_guide/AutoCSA_guide_v1_fig2.png)
 
 
 ## 3.c) Reference Trace Selection

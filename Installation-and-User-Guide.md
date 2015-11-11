@@ -217,7 +217,7 @@ An example set of trace files are available from our website so you can test Aut
 
 The resulting mutations are displayed in a series of webpages. The webpages are generated in the folder which has been specified in the setup section and is called index.html. You just need to type the address into the web browser or double click on the index.html icon. 
 
-For a demo click here 
+For a demo click [here](http://web.archive.org/web/20130202003352/http://www.sanger.ac.uk/genetics/CGP/Software/AutoCSA/demo/index.html) 
 
 The index.html page lists the amplimer sequences that have been screened and links to the comparisons that were performed (Comparison data), information about the reference traces used (Wildtypes) and number of mutations identified (Figure 11).
 
@@ -263,7 +263,7 @@ Figure 16. Detailed Heterozygous Insertion and Deletion Page
 # 8. Parameters
 AutoCSA has a number of parameters which can be set for advanced users.
 
-Drop parameter
+**Drop parameter**
 As outlined in the "Main Concepts of AutoCSA" section above, the main signature that the software uses to detect heterozygote mutations is a drop in signal intensity between a reference and trace under-investigation for a particular base. The software default value for this is 20% drop or greater. Any drop that is less than 20% is ignored and any equal or above is run through a further set of tests to see if it is a valid mutation. If this parameter is increased then this will have the affect of decreasing the false calls made by the software but will also decrease the sensitivity of the software. If AutoCSA is being used to detect homozygous mutations or looking of 50:50 heterozygotes the drop can be increased to around 40% which will significantly reduce false calls.
 
 The drop value can be altered in AutoCSA by editing the critMutRatio parameter in the csa_analysis.properties file. This file is located in the resource subfolder where StandaloneCSA has been installed. The change can be made by using a simple text editor like notepad.
@@ -281,8 +281,8 @@ flagging | 1 | flagging will run when '1'
 generate_all_full_traces | 0 | all full trace views generated when '1'
 (normally only generated when a variant is found or best normal trace)
 mobility_correct | 0 | applies to 'scf' files, currently not used
-remove_not_in_roi | 1 | removes variants outside of ROI from view when '1'
-run_num	initialsed in setup | position in filename that indicates run number
+remove_not_in_roi | 1 | removes variants outside of ROI from view when '1' 
+run_num | initialsed in setup | position in filename that indicates run number
 sample_type | initialsed in setup | position in filename that indicates wildtype or variant sample
 sense_identifier | initialsed in setup | character indicating sense/forward sequencing direction
 seq_file_extension | initialsed in setup | extension on sequencing files

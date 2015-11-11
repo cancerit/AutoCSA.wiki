@@ -95,7 +95,7 @@ Figure 3. java.com website
 
 
 ## 4.b) Installing AutoCSA
-AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the [zip download](http://web.archive.org/web/20130202003352/http://www.sanger.ac.uk/genetics/CGP/Software/AutoCSA/downloads/AutoCSA.zip). The installer will then guide you through the initial setup stages.
+AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the [[zip download|downloads/AutoCSA.zip]]. The installer will then guide you through the initial setup stages.
 
 Click through the installation guide (Figure 4). You must accept our license agreement in order to complete the installation. The guide will also prompt you to where you would like the software to be installed. The default location is C:\Program Files\AutoCSA (hint:- it is worth noting where the software is installed as you will need to go to the folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
 
@@ -217,7 +217,7 @@ An example set of trace files are available from our website so you can test Aut
 
 The resulting mutations are displayed in a series of webpages. The webpages are generated in the folder which has been specified in the setup section and is called index.html. You just need to type the address into the web browser or double click on the index.html icon. 
 
-For a demo click [here](http://web.archive.org/web/20130202003352/http://www.sanger.ac.uk/genetics/CGP/Software/AutoCSA/demo/index.html) 
+For a demo click [[here|demo]]
 
 The index.html page lists the amplimer sequences that have been screened and links to the comparisons that were performed (Comparison data), information about the reference traces used (Wildtypes) and number of mutations identified (Figure 11).
 

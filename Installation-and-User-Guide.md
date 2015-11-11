@@ -109,7 +109,7 @@ The initial setup of AutoCSA has been simplified by the use of a setup wizard wh
 
 ## 5.a) Defining the Filename Format and Input/Output Folders
 
-The second page of the wizard prompts you for an example of a sample trace file and 2 folder locations, input/output (Figure 5). AutoCSA requires that certain information about a file is recorded in its actual name. An identifier is used to split these fields within the file name which can be defined by the user. Below is an example format for the reference and sample trace names with underscore (_) being used to split the different components of the file name.
+The second page of the wizard prompts you for an example of a sample trace file and 2 folder locations, input/output (Figure 5). AutoCSA requires that certain information about a file is recorded in its actual name. An identifier is used to split these fields within the file name which can be defined by the user. Below is an example format for the reference and sample trace names with underscore (\_) being used to split the different components of the file name.
 
 **Example of reference trace filenames:**
 
@@ -129,7 +129,7 @@ All filenames should contain the five fields below:-
 - Indication which forward and reverse traces are paired together (Must contain one or more numerical digits)(e.g. Run1, Run2)
 
 The following three bullet points should help you to fill in page 2 of the wizard (Figure 5):-
-- **An example sequencing file.** The wizard requires the location of an example trace file, which it then uses to help define the fields in the file name on the next page. Click the browse button and navigate to a folder with a trace file and select the file. Then click Open, the wizard should automically add the path of this file to the text box.
+- **An example sequencing file.** The wizard requires the location of an example trace file, which it then uses to help define the fields in the file name on the next page. Click the browse button and navigate to a folder with a trace file and select the file. Then click Open, the wizard should automatically add the path of this file to the text box.
 - **Root of input directories.** This is the top folder where the trace files are stored. AutoCSA will look in all subdirectories below this for trace files and if all the other data which is needed is available will analyse the trace. Again, click the browse button and navigate to the directory. Then Click Open.
 - **An output location.** This is the directory where the webpages and excel spreadsheets containing the output will be saved to. You need to create a directory to store the output in a convenient place. Then click the browse button, navigate to the output directory and select it. Then click Open.
 
@@ -144,27 +144,27 @@ BRAFexon11_NCI-H1395_sample_f_Run1.scf
 
 The questions are shown below along with the answers required if the file name above is used (in red):-
 
-1. Please enter the trace file extension used, e.g. ab1, scf (do not include ".").**scf**
+1. Please enter the trace file extension used, e.g. ab1, scf (do not include "."). **scf**
 
-2. Please enter the character used to divide the components of the file names, e.g. "\_".**\_**
+2. Please enter the character used to divide the components of the file names, e.g. "\_". **\_**
 
 The wizard then splits the filename up and lists the fields in the filename components table (Figure 6, text box on right side).
 
-3. Please enter the number (shown in the file components table) for the "amplimer name".**1**
+3. Please enter the number (shown in the file components table) for the "amplimer name". **1**
 
-4. Please enter the number (shown in the file components table) for the "sample name".**2**
+4. Please enter the number (shown in the file components table) for the "sample name". **2**
 
 5. Please enter the number (shown in the file components table) indicating if the trace is a "reference" or a "sample to be screened". **3**
 
-6. Please enter the text that defines the reference trace, e.g. "reference".**reference**
+6. Please enter the text that defines the reference trace, e.g. "reference". **reference**
 
-7. Please enter the number (shown in the file components table) indicating if the trace is forward or reverse.**4**
+7. Please enter the number (shown in the file components table) indicating if the trace is forward or reverse. **4**
 
-8. Please enter the text that defines the forward trace, e.g. "f" or "s", (any numeric characters will be removed).**f**
+8. Please enter the text that defines the forward trace, e.g. "f" or "s", (any numeric characters will be removed). **f**
 
-9. Please enter the text that defines the reverse trace, e.g. "r" or "a", (any numeric characters will be removed).**r**
+9. Please enter the text that defines the reverse trace, e.g. "r" or "a", (any numeric characters will be removed). **r**
 
-10. Please enter the number (shown in the file components table) indicating which traces are paired together in this experiment, e.g. "Run1", (any non-numeric characters will be removed).**5**
+10. Please enter the number (shown in the file components table) indicating which traces are paired together in this experiment, e.g. "Run1", (any non-numeric characters will be removed). **5**
 
 Figure 6. Setup Wizard Completed File Format Form
 ![Setup complete](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/installerPage3.png)

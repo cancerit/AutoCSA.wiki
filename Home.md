@@ -13,7 +13,7 @@ The following documentation is available:-
 * [[Quick Start Guide|Quick-Start-Guide]]
 * [[Installation and User Guide|Installation-and-User-Guide]]
 * [[Detailed Description of the Algorithm|Algorithm-Description]]
-* Using the AutoCSA API
+* [[Using the AutoCSA API|using-autocsa-via-the-api]]
 * AutoCSA API
 * Software and libraries
 * FAQ

@@ -328,8 +328,8 @@ Generally it is anticipated that the first 50 residues of a sequencing reaction 
 
 For this reason we recommend that the ROI should be defined as approximately:
 
-amplimerName-roi=50,(amplimerLength-50) for bi-directional sequencing
-amplimerName-roi=50,amplimerLength for uni-directional sequencing
+- **amplimerName-roi=50,(amplimerLength-50)** for bi-directional sequencing
+- **amplimerName-roi=50,amplimerLength** for uni-directional sequencing
 
 
 # 13. Licence

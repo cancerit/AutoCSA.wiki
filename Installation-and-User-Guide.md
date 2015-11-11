@@ -59,24 +59,24 @@ NOTE: Flagging was designed with bi-directional sequencing in mind and so perfor
 
 Listed below are a description of all possible sequence variant types called by AutoCSA. The first 5 types are basic mutations found in the trace under investigation, 6-7 define mutations in the reference trace, 8-9 are mutations which cannot be fully characterised by AutoCSA.
 
-1. Heterozygous Substitutions
-Called when AutoCSA detects a peak height drop in the trace with respect to the reference trace and a mutant peak satisfying a number of validity tests.
-2. Homozygous Substitutions
-Called when AutoCSA detects a missing base in the trace, and instead finds an alternate base, which must satisfy a number of validity tests.
-3. Heterozygous Insertions and Deletions
-These variant types are characterised by a high concentration of individual heterozygous substitutions emanating from a position in the trace with a marked decrease in the quality profile. In order for these calls to be made AutoCSA must also be able to derive an annotation of the Indel i.e. insertion or deletion and the changed bases.
-4. Homozygous Insertions and Deletions
-These are called when AutoCSA detects either a series of extra bases (not present in the amplimer) or missing bases in the trace without an associated jump in scan index.
-5. Homozygous Complex (Indel)
-These are called when an insertion and deletion exist at the same base location (indel), i.e. a set of bases are deleted and replaced with a different set of bases.
-6. Homozygous Germline Substitutions
-Called when the identical substitution is detected on both the reference and trace being screened.
-7. Homozygous Reference Substitutions
-These are called when the reference trace contains a homozygous substitution when compared to the DNA amplimer sequence.
-8. Speculative Indels (Het and Hom)
-These variant types are called when AutoCSA cannot fully characterise an insertion or deletion, location and/or base change.
-9. Trace Hole
-Trace holes represent a failure to match a nucleotide in the amplimer with a base in the trace, and a subsequent failure to characterise a mutation.
+1. **Heterozygous Substitutions**
+   Called when AutoCSA detects a peak height drop in the trace with respect to the reference trace and a mutant peak satisfying a number of validity tests.
+2. **Homozygous Substitutions**
+   Called when AutoCSA detects a missing base in the trace, and instead finds an alternate base, which must satisfy a number of validity tests.
+3. **Heterozygous Insertions and Deletions**
+   These variant types are characterised by a high concentration of individual heterozygous substitutions emanating from a position in the trace with a marked decrease in the quality profile. In order for these calls to be made AutoCSA must also be able to derive an annotation of the Indel i.e. insertion or deletion and the changed bases.
+4. **Homozygous Insertions and Deletions**
+   These are called when AutoCSA detects either a series of extra bases (not present in the amplimer) or missing bases in the trace without an associated jump in scan index.
+5. **Homozygous Complex (Indel)**
+   These are called when an insertion and deletion exist at the same base location (indel), i.e. a set of bases are deleted and replaced with a different set of bases.
+6. **Homozygous Germline Substitutions**
+   Called when the identical substitution is detected on both the reference and trace being screened.
+7. **Homozygous Reference Substitutions**
+   These are called when the reference trace contains a homozygous substitution when compared to the DNA amplimer sequence.
+8. **Speculative Indels (Het and Hom)**
+   These variant types are called when AutoCSA cannot fully characterise an insertion or deletion, location and/or base change.
+9. **Trace Hole**
+   Trace holes represent a failure to match a nucleotide in the amplimer with a base in the trace, and a subsequent failure to characterise a mutation.
 
 
 # 4. Installing Java and AutoCSA

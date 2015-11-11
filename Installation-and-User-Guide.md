@@ -143,17 +143,17 @@ The wizard then takes the sample file that you provided on the last page and usi
 BRAFexon11_NCI-H1395_sample_f_Run1.scf
 
 The questions are shown below along with the answers required if the file name above is used (in red):-
-1. Please enter the trace file extension used, e.g. ab1, scf (do not include "."). <span style="color:red"> scf </span>
-2. Please enter the character used to divide the components of the file names, e.g. "_". <span style="color:red"> _ </span>
+1. Please enter the trace file extension used, e.g. ab1, scf (do not include "."). **scf**
+2. Please enter the character used to divide the components of the file names, e.g. "_". **_**
 The wizard then splits the filename up and lists the fields in the filename components table (Figure 6, text box on right side).
-3. Please enter the number (shown in the file components table) for the "amplimer name". <span style="color:red"> 1 </span>
-4. Please enter the number (shown in the file components table) for the "sample name". <span style="color:red"> 2 </span>
-5. Please enter the number (shown in the file components table) indicating if the trace is a "reference" or a "sample to be screened". <span style="color:red"> 3 </span>
-6. Please enter the text that defines the reference trace, e.g. "reference". <span style="color:red"> reference </span>
-7. Please enter the number (shown in the file components table) indicating if the trace is forward or reverse. <span style="color:red"> 4 </span>
-8. Please enter the text that defines the forward trace, e.g. "f" or "s", (any numeric characters will be removed). <span style="color:red"> f </span>
-9. Please enter the text that defines the reverse trace, e.g. "r" or "a", (any numeric characters will be removed). <span style="color:red"> r </span>
-10. Please enter the number (shown in the file components table) indicating which traces are paired together in this experiment, e.g. "Run1", (any non-numeric characters will be removed). <span style="color:red"> 5 </span>
+3. Please enter the number (shown in the file components table) for the "amplimer name". **1**
+4. Please enter the number (shown in the file components table) for the "sample name". **2**
+5. Please enter the number (shown in the file components table) indicating if the trace is a "reference" or a "sample to be screened". **3**
+6. Please enter the text that defines the reference trace, e.g. "reference". **reference**
+7. Please enter the number (shown in the file components table) indicating if the trace is forward or reverse. **4**
+8. Please enter the text that defines the forward trace, e.g. "f" or "s", (any numeric characters will be removed). **f**
+9. Please enter the text that defines the reverse trace, e.g. "r" or "a", (any numeric characters will be removed). **r**
+10. Please enter the number (shown in the file components table) indicating which traces are paired together in this experiment, e.g. "Run1", (any non-numeric characters will be removed). **5**
 
 Figure 6. Setup Wizard Completed File Format Form
 ![Setup complete](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/install_guide/installerPage3.png)
@@ -170,7 +170,7 @@ Figure 7. Setup Wizard Amplimer Form
 
 ## 5.c) Manually configuring AutoCSA
 
-There are two main configuration files for AutoCSA, the standaloneCsa.properties file and the amplimer.properties file. Both files are located in the directory where AutoCSA is installed, (the default location is C:\Program Files\AutoCSA). These files can be edited manually using a basic text editor (care must be taken as editors can add hidden characters and file extensions which could crash AutoCSA) or setup can be run again and the files will be overwritten.
+There are two main configuration files for AutoCSA, the standaloneCsa.properties file and the amplimer.properties file. Both files are located in the directory where AutoCSA is installed, (the default location is `C:\Program Files\AutoCSA`). These files can be edited manually using a basic text editor (care must be taken as editors can add hidden characters and file extensions which could crash AutoCSA) or setup can be run again and the files will be overwritten.
 
 The standaloneCsa properties file contains information on the makeup of the file name, where input/output directories are and several other parameters (See Parameters Section, Figure 8).
 

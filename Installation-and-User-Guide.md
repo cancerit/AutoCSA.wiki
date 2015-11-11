@@ -146,7 +146,7 @@ The questions are shown below along with the answers required if the file name a
 
 1. Please enter the trace file extension used, e.g. ab1, scf (do not include "."). **scf**
 
-2. Please enter the character used to divide the components of the file names, e.g. "_". **_**
+2. Please enter the character used to divide the components of the file names, e.g. "_". **\_**
 The wizard then splits the filename up and lists the fields in the filename components table (Figure 6, text box on right side).
 
 3. Please enter the number (shown in the file components table) for the "amplimer name". **1**

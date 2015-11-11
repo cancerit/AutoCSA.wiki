@@ -1,8 +1,8 @@
-1. [Introduction](#1.-introduction)
-2. [Release](#2.-release)
-3. [The Main Concepts of AutoCSA](#3.-the-main-concepts-of-autocsa)
-4. [Installing AutoCSA](#4.-installing-autocsa)
-5. [Setting Up AutoCSA](#5.-setting-up-autocsa)
+1. [Introduction](#introduction)
+2. [Release](#release)
+3. [The Main Concepts of AutoCSA](#the-main-concepts-of-autocsa)
+4. [Installing AutoCSA](#installing-autocsa)
+5. [Setting Up AutoCSA](#setting-up-autocsa)
 6. [Running AutoCSA](#running-autocsa)
 7. [Web Interface](#web-interface)
 8. [Parameters](#parameters)
@@ -12,17 +12,17 @@
 12. [Region of Interest (ROI)](#region-of-interest-(roi))
 13. [Licence](#license)
 
-# 1. Introduction
+# Introduction
 
 AutoCSA (Automatic Comparative Sequence Analysis) is a mutation detection program designed to detect small mutations (1-50 bases) in sequence traces. It is capable of detecting both homozygous and heterozygous base substitutions and small insertions and deletions. The software is written in java and has been designed in a modular way so it can be easily integrated into sequencing pipelines or run as a standalone application. The software comes with a web-based viewer so potential mutations can be rapidly inspected. A spreadsheet of the results is generated so the data can be easily edited and moved onto other applications. There is also the option to add the gene DNA sequences so the mutations can be automatically annotated at the protein level. It has specifically been designed with high throughput environments in mind, so it is easy to automate the analysis of large amounts of data with little manual intervention.
 
 
-# 2. Release
+# Release
 
 AutoCSA current release is version 1.0Beta.
 
 
-# 3. The Main Concepts of AutoCSA
+# The Main Concepts of AutoCSA
 
 In order to run AutoCSA successfully it is important to understand the main concepts of the algorithm. This section can be skipped but it should help you in running and getting the best out of the software.
 
@@ -78,7 +78,7 @@ Trace Hole
 Trace holes represent a failure to match a nucleotide in the amplimer with a base in the trace, and a subsequent failure to characterise a mutation.
 
 
-# 4. Installing Java and AutoCSA
+# Installing Java and AutoCSA
 
 AutoCSA should run on most computer systems as long as it supports a recent version of the java programming language (or java runtime environment). However, we have only tested the code on Linux, MS Windows XP and Mac OS X 10 and cannot guarantee that it will work or run as designed on other systems.
 
@@ -102,7 +102,7 @@ Figure 4 Installation Wizard
 
 
 
-# 5. Setting up AutoCSA
+# Setting up AutoCSA
 
 The initial setup of AutoCSA has been simplified by the use of a setup wizard which will guide you through a series of menus and questions. The wizard system prompts the user for where the trace files are located, where the output should go and the make up of the trace file name. The setup only needs to run through once. AutoCSA can also be configured manually and the final part of this section outlines how this can be achieved.
 
@@ -186,7 +186,7 @@ Figure 9 Example of a Amplimer File
 
 
 
-# 6. Running AutoCSA
+# Running AutoCSA
 
 Once setup is complete AutoCSA can be run by clicking on the run icon in the folder where AutoCSA was installed (Figure 10). The default location is C:\Program Files\AutoCSA. A terminal will appear which will display the progress of the software and also any errors. Once AutoCSA has finished running it will automatically open a web browser with a summary of the results. Details of the web interfaces is detailed in the next section.
 
@@ -201,7 +201,7 @@ Copy the amplimer.properties file from the downloaded directory to the directory
 Run AutoCSA by clicking on the run icon in the AutoCSA directory (see start of this section).
 
 
-# 7. Web interface
+# Web interface
 
 The resulting mutations are displayed in a series of webpages. The webpages are generated in the folder which has been specified in the setup section and is called index.html. You just need to type the address into the web browser or double click on the index.html icon. 
 
@@ -243,7 +243,7 @@ Figure 16 Detailed Heterozygous Insertion and Deletion Page
 
 
 
-# 8. Parameters
+# Parameters
 AutoCSA has a number of parameters which can be set for advanced users.
 
 Drop parameter
@@ -281,7 +281,7 @@ AutoCSA generates an image of the mutation and surrounding bases to allow manual
 Removal of variants not in ROI (remove_not_in_roi)
 Variants found outside of the region of interest are normally removed as these are expected to be in areas of poor quality (the beginning and end of the amplimer).
 
-# 9. Protein Annotation
+# Protein Annotation
 AutoCSA has the ability to annotate the mutation change at the protein level. In order for this option to work the CDS of the gene must be provided and linked to the amplimer sequence being used. This information is recorded in the amplimer.properties file (figure 17). For each amplimer name a line indicating which gene cds it maps to must be provided:-
 
 map-STK11exon1=STK11
@@ -296,7 +296,7 @@ Figure 17 Fields required in the amplimer.properties file for protein annotation
 
 
 
-# 10. Requirements
+# Requirements
 AutoCSA is written in java and will run under java 1.4 which must be downloaded and installed on your computer before installation. It is available from Sun's Java site or see installation instructions.
 
 The software is optimised to run on sequence traces generated by ABI3730 sequencers running with 36cm capillaries, RapidSeq-15sec run module and POP7 sequencing buffer. AutoCSA uses the raw sequence channels which are also present in the files generated by the sequencers (.ab1 file extension).
@@ -305,11 +305,11 @@ Due to the nature of sequence traces, AutoCSA does not attempt to match the DNA 
 
 The software has been tested successfully under linux, MS windows XP, and Mac OS X 10.4.6.
 
-# 11. Detailed Algorithm
+# Detailed Algorithm
 Please click here for a detailed description of the algorithm.
 
 
-# 12. Region of Interest (ROI)
+# Region of Interest (ROI)
 The region of interest serves two functions:
 
 Indicates the approximate coding portion of the amplimer
@@ -323,7 +323,7 @@ amplimerName-roi=50,(amplimerLength-50) for bi-directional sequencing
 amplimerName-roi=50,amplimerLength for uni-directional sequencing
 
 
-# 13. Licence
+# Licence
 Copyright (c) 2006 Genome Research Ltd.
 Author: Cancer Genome Project, cgpit@sanger.ac.uk
 

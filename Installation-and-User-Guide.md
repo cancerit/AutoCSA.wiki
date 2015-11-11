@@ -278,8 +278,7 @@ delimiter | initialsed in setup | character between filename components
 direction | initialsed in setup | position in filename that indicates sequencing direction
 dna_name | initialsed in setup | position in filename that indicates sample name
 flagging | 1 | flagging will run when '1'
-generate_all_full_traces | 0 | all full trace views generated when '1'
-(normally only generated when a variant is found or best normal trace)
+| generate_all_full_traces | 0 | all full trace views generated when '1' (normally only generated when a variant is found or best normal trace) |
 mobility_correct | 0 | applies to 'scf' files, currently not used
 remove_not_in_roi | 1 | removes variants outside of ROI from view when '1' 
 run_num | initialsed in setup | position in filename that indicates run number

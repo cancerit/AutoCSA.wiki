@@ -139,7 +139,7 @@ Figure 5. Page 2 of the Setup Wizard, (define sample trace file and input and ou
 
 The wizard then takes the sample file that you provided on the last page and using the file as an example asks a series of questions so the fields in the filename can be defined (Figure 6).
 
-An example file name:-
+**An example file name:-**
 BRAFexon11_NCI-H1395_sample_f_Run1.scf
 
 The questions are shown below along with the answers required if the file name above is used (in red):-

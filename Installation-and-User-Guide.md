@@ -1,16 +1,16 @@
-1 Introduction
-2 Release
-3 The Main Concepts of AutoCSA
-4 Installing AutoCSA
-5 Setting Up AutoCSA
-6 Running AutoCSA
-7 Web Interface
-8 Parameters
-9 Protein Annotation
-10 Requirements
-11 Detailed Algorithm
-12 Region of Interest (ROI)
-13 Licence
+1. Introduction
+2. Release
+3. The Main Concepts of AutoCSA
+4. Installing AutoCSA
+5. Setting Up AutoCSA
+6. Running AutoCSA
+7. Web Interface
+8. Parameters
+9. Protein Annotation
+10. Requirements
+11. Detailed Algorithm
+12. Region of Interest (ROI)
+13. Licence
 
 # 1. Introduction
 

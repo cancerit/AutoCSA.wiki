@@ -1,4 +1,4 @@
-1. [Introduction](#introduction)
+1. [Introduction](#1-introduction)
 2. [Release](#release)
 3. [The Main Concepts of AutoCSA](#the-main-concepts-of-autocsa)
 4. [Installing AutoCSA](#installing-java-and-autocsa)
@@ -12,7 +12,7 @@
 12. [Region of Interest (ROI)](#region-of-interest-roi)
 13. [Licence](#licence)
 
-# Introduction
+# 1. Introduction
 
 AutoCSA (Automatic Comparative Sequence Analysis) is a mutation detection program designed to detect small mutations (1-50 bases) in sequence traces. It is capable of detecting both homozygous and heterozygous base substitutions and small insertions and deletions. The software is written in java and has been designed in a modular way so it can be easily integrated into sequencing pipelines or run as a standalone application. The software comes with a web-based viewer so potential mutations can be rapidly inspected. A spreadsheet of the results is generated so the data can be easily edited and moved onto other applications. There is also the option to add the gene DNA sequences so the mutations can be automatically annotated at the protein level. It has specifically been designed with high throughput environments in mind, so it is easy to automate the analysis of large amounts of data with little manual intervention.
 

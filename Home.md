@@ -14,9 +14,9 @@ The following documentation is available:-
 * [[Installation and User Guide|Installation-and-User-Guide]]
 * [[Detailed Description of the Algorithm|Algorithm-Description]]
 * [[Using the AutoCSA API|using-autocsa-via-the-api]]
-* AutoCSA API
-* Software and libraries
-* FAQ
+* [[AutoCSA API|http://web.archive.org/web/20130201232011/http://www.sanger.ac.uk/genetics/CGP/Software/AutoCSA/javadoc]]
+* [[Software and libraries|]]
+* [[FAQ|FAQ]]
 
 If you have any problems with installing autoCSA please contact us at the following address, cgpit@sanger.ac.uk.
 

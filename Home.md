@@ -14,7 +14,7 @@ The following documentation is available:-
 * [[Installation and User Guide|Installation-and-User-Guide]]
 * [[Detailed Description of the Algorithm|Algorithm-Description]]
 * [[Using the AutoCSA API|using-autocsa-via-the-api]]
-* [[AutoCSA API|http://web.archive.org/web/20130201232011/http://www.sanger.ac.uk/genetics/CGP/Software/AutoCSA/javadoc]]
+* [AutoCSA API](http://cancerit.github.io/AutoCSA/docs/api/)
 * [[Software and libraries|]]
 * [[FAQ|FAQ]]
 

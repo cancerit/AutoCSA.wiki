@@ -217,7 +217,7 @@ An example set of trace files are available from our website so you can test Aut
 
 The resulting mutations are displayed in a series of webpages. The webpages are generated in the folder which has been specified in the setup section and is called index.html. You just need to type the address into the web browser or double click on the index.html icon. 
 
-For a demo click [[here|demo]]
+For a demo click [[here|autocsa-demo]]
 
 The index.html page lists the amplimer sequences that have been screened and links to the comparisons that were performed (Comparison data), information about the reference traces used (Wildtypes) and number of mutations identified (Figure 11).
 

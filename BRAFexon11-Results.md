@@ -1,6 +1,0 @@
-| Sample Type | Amplimer | Dna | Strand | Run | Status | Comparison coverage | Average Q | Substitutions & Holes | Other variants |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Variant | BRAFexon11 | NCI-H1395 | Sense | [[1|nci-h1395-forward-trace]] | Passed | 56-476 | 11.63 | [[1|]](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/demo/BRAFexon11/normal1_1_f_284-284-1.png) | None |
-| Variant | BRAFexon11 | NCI-H1395 | Antisense | [1](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/demo/BRAFexon11/NCI-H1395-1-r.png) | Passed | 19-449 | 11.51 | [1](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/demo/BRAFexon11/normal1_1_r_284-284-1.png) | None |
-| Wildtype | BRAFexon11 | normal1 | Sense | [1](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/demo/BRAFexon11/normal1-1-f.png) | Passed | - | 16.43 | - | - |
-| Wildtype | BRAFexon11 | normal1 | Antisense | [1](https://github.com/cancerit/AutoCSA/blob/master/wiki/images/demo/BRAFexon11/normal1-1-r.png) | Passed | - | 17.96 | - | - |

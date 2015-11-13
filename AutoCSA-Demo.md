@@ -4,7 +4,7 @@
 
 | Amplimer name | Comparison data | Wildtype panel | Reads with variants |
 | --- | --- | --- | --- |
-| BRAFexon11 | Results | Wildtypes | 2 |
-| INSRRexon3 | Results | Wildtypes | 2 |
-| STK11exon1 | Results | Wildtypes | 2 |
-| TNNI3Kexon23 | Results | Wildtypes | 2 |
+| [[BRAFexon11|brafexon11-data]] | [[Results|]] | [[Wildtypes|]] | [[2|]] |
+| [[INSRRexon3|insrrexon3-data]] | [[Results|]] | [[Wildtypes|]] | [[2|]] |
+| [[STK11exon1|stk11exon1-data]] | [[Results|]] | [[Wildtypes|]] | [[2|]] |
+| [[TNNI3Kexon23|tnni3kexon23-data]] | [[Results|]] | [[Wildtypes|]] | [[2|]] |

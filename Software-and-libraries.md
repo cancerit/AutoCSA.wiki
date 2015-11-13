@@ -1,6 +1,6 @@
 Standalone AutoCSA was developed using [Netbeans IDE](https://netbeans.org/) (v5.5). 
 
-The installer was created using [IzPack](http://www.izforge.com/izpack/) (v3.10.0). 
+The installer was created using [IzPack](http://izpack.org/) (v3.10.0). 
 
 The following java libraries have been used in the development of Standalone AutoCSA. 
 

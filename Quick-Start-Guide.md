@@ -26,7 +26,7 @@ Figure 1. java.com website![java.com](https://github.com/cancerit/AutoCSA/blob/m
 
 # Download AutoCSA and the Example Set
 
-AutoCSA and an example dataset are available from here. You just need to click on the link and save the file to a folder on your computer. Once downloaded the zip file must be uncompressed, for PC users right click on the zip file and select extract all, which will run the Extraction Wizard program. This should result in a directory called AutoCSA being created containing the following:
+AutoCSA and an example dataset are available from [here](https://github.com/cancerit/AutoCSA/raw/master/resources/AutoCSA.zip). You just need to click on the link and save the file to a folder on your computer. Once downloaded the zip file must be uncompressed, for PC users right click on the zip file and select extract all, which will run the Extraction Wizard program. This should result in a directory called AutoCSA being created containing the following:
 
 * AutoCSA
   * csa-installer.jar
@@ -47,7 +47,7 @@ Figure 2. Example_data Subfolders
 
 # Install AutoCSA
 
-AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the zip download. The installer will then guide you through the initial setup stages.
+AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the [zip download](https://github.com/cancerit/AutoCSA/raw/master/resources/AutoCSA.zip). The installer will then guide you through the initial setup stages.
 
 Click through the installation guide. You must accept our license agreement in order to complete the installation. The guide will also prompt you for where you would like the software installed. The default location is `C:\Program Files\AutoCSA` (hint:- it is worth noting where the software is installed as you will need to go to this folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
 

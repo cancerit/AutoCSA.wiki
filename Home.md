@@ -15,7 +15,7 @@ The following documentation is available:-
 * [[Detailed Description of the Algorithm|Algorithm-Description]]
 * [[Using the AutoCSA API|using-autocsa-via-the-api]]
 * [AutoCSA API](http://cancerit.github.io/AutoCSA/docs/api/)
-* [[Software and libraries|]]
+* [[Software and libraries|software-and-libraries]]
 * [[FAQ|FAQ]]
 
 If you have any problems with installing autoCSA please contact us at the following address, cgpit@sanger.ac.uk.

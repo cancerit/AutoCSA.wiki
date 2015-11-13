@@ -95,7 +95,7 @@ Figure 3. java.com website
 
 
 ## 4.b) Installing AutoCSA
-AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the [[zip download|downloads/AutoCSA.zip]]. The installer will then guide you through the initial setup stages.
+AutoCSA comes with an installer so you just need to double click on csa-installer.jar which was included in the root directory of the [zip download](https://github.com/cancerit/AutoCSA/raw/master/resources/AutoCSA.zip). The installer will then guide you through the initial setup stages.
 
 Click through the installation guide (Figure 4). You must accept our license agreement in order to complete the installation. The guide will also prompt you to where you would like the software to be installed. The default location is C:\Program Files\AutoCSA (hint:- it is worth noting where the software is installed as you will need to go to the folder to run AutoCSA). Once this has been completed the installation guide will automatically run the setup wizard (see next section).
 
@@ -206,7 +206,7 @@ Figure 10. Running AutoCSA
 
 
 Running AutoCSA's example set
-An example set of trace files are available from our website so you can test AutoCSA and get used to configuring the system. The example set has examples of the 4 main mutations that AutoCSA can detect, a heterozygous substitution, a homozygous substitution, a heterozygous indel and a homozygous indel. The zipped file is available from [here](insert link). You just need to click on the link and save to a folder on your computer. Once downloaded the zip file must be decompressed by double clicking on the icon. Once downloading and uncompressing has been completed you then need to follow these instructions to configure AutoCSA (further help on running the example data set is available from the [[quick start document|Quick-Start-Guide]] ):-
+An example set of trace files are available from our website so you can test AutoCSA and get used to configuring the system. The example set has examples of the 4 main mutations that AutoCSA can detect, a heterozygous substitution, a homozygous substitution, a heterozygous indel and a homozygous indel. The zipped file is available from [here](https://github.com/cancerit/AutoCSA/raw/master/resources/AutoCSA.zip). You just need to click on the link and save to a folder on your computer. Once downloaded the zip file must be decompressed by double clicking on the icon. Once downloading and uncompressing has been completed you then need to follow these instructions to configure AutoCSA (further help on running the example data set is available from the [[quick start document|Quick-Start-Guide]] ):-
 
 1. Rerun the setup program and follow the instructions as in the setup AutoCSA section above. The files are named as set out in the above section. The amplimer section can be ignored as a completed amplimer.properties file comes in the top directory of the zip file.
 2. Copy the amplimer.properties file from the downloaded directory to the directory where AutoCSA is installed.

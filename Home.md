@@ -39,6 +39,6 @@ Please read the [[licensing agreement|AutoCSA-License]] before downloading and u
 
 File | Version | Description | Released
 ---- | ------- | ---------- | --------
-AutoCSA | 1.0 | Includes example data files | 6/06/07
-AutoCSA API | 1.0 | Javadocs | 22/02/07
+[AutoCSA](https://github.com/cancerit/AutoCSA/raw/master/resources/AutoCSA.zip) | 1.0 | Includes example data files | 6/06/07
+[AutoCSA API](https://github.com/cancerit/AutoCSA/raw/master/resources/AutoCSA_API.zip) | 1.0 | Javadocs | 22/02/07
 		

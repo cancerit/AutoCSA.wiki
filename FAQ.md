@@ -26,6 +26,14 @@ ls *.ab1 | perl -MABIF -ne 'print; chomp; $abif = Bio::Trace::ABIF->new(); $abif
 <p>Thanks to Avishay Vaknin (Compugen) for this solution.</p></td>
 </tr>
 
+<tr>
+<td>Standalone AutoCSA has failed with the following exception;
+<code>WARN uk.ac.sanger.cgp.autocsa.util.ConvertTrace - Caught IOException: .\resources\mobCorrFiles\KB_3730_POP7_BDTv3.mob (The system cannot find the file specified)
+WARN uk.ac.sanger.cgp.autocsa.util.ConvertTrace - mobilityCorrect: problem reading mobfile</code></td>
+<td>The problem here is that autoCSA cannot locate the required Mobility Correction datafile as set in your ab1 trace files. We have included a Mobility Correction file as used by our systems (DT3730POP7=BDv3.mob), you can copy this file to the file required on your system (in directory .\resources\mobCorrFiles), with; 
+cp "DT3730POP7=BDv3.mob" "KB_3730_POP7_BDTv3.mob" (in this case but probably a different filename in you case).</td>
+</tr>
+
 </table>
 
 
